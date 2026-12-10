@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e21, type: 3}
+  m_Name: Quiz_Chromosome
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Quiz.QuizData
+  entryId: chromosome
+  title: "Quiz Chromosome"
+  questions:
+  - question: "Combien de chromosomes possede un genome humain normal ?"
+    answers:
+    - "23"
+    - "44"
+    - "46"
+    - "48"
+    correctIndex: 2
+    difficulty: 0  - question: "Que se passe-t-il pendant la prophase de la mitose ?"
+    answers:
+    - "Les chromosomes se separent"
+    - "La chromatine se condense en chromosomes visibles"
+    - "L'ADN est replique"
+    - "Les chromatides soeurs se separent"
+    correctIndex: 1
+    difficulty: 1  - question: "Quelle anomalie chromosomique cause le syndrome de Down ?"
+    answers:
+    - "Une deletion du chromosome 21"
+    - "Une trisomie du chromosome 21"
+    - "Une translocation 9-22"
+    - "Une monosomie X"
+    correctIndex: 1
+    difficulty: 1  - question: "Que produit le crossing-over pendant la meiosis ?"
+    answers:
+    - "Une duplication de genes"
+    - "Un echange de segments entre chromatides homologues"
+    - "Une mutation ponctuelle"
+    - "Une translocation"
+    correctIndex: 1
+    difficulty: 2  - question: "Pourquoi l'ADN ne se condense-t-il en chromosomes que pendant la division cellulaire ?"
+    answers:
+    - "Pour proteger l'ADN des radiations"
+    - "Pour permettre la transcription en permanence et ne condenser qu'au moment du transport"
+    - "Pour economiser de l'energie"
+    - "Par hasard evolutif"
+    correctIndex: 1
+    difficulty: 3

@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e21, type: 3}
+  m_Name: Quiz_Cellule
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Quiz.QuizData
+  entryId: cellule
+  title: "Quiz Cellule"
+  questions:
+  - question: "Quelle organite produit l'ATP, la monnaie energetique de la cellule ?"
+    answers:
+    - "Le noyau"
+    - "La mitochondrie"
+    - "Le ribosome"
+    - "Le lysosome"
+    correctIndex: 1
+    difficulty: 0  - question: "Quelle difference structurale majeure distingue une cellule eucaryote d'une procaryote ?"
+    answers:
+    - "La presence de ribosomes"
+    - "Le noyau delimite par une membrane"
+    - "La presence d'ADN"
+    - "La membrane plasmique"
+    correctIndex: 1
+    difficulty: 1  - question: "Ou sont synthetisees les proteines destinees a la secretion ?"
+    answers:
+    - "Dans le noyau"
+    - "Sur les ribosomes libres du cytoplasme"
+    - "Sur le reticulum endoplasmique rugueux"
+    - "Dans les lysosomes"
+    correctIndex: 2
+    difficulty: 1  - question: "Pourquoi les lysosomes sont-ils surnommes 'sacs suicidaires' ?"
+    answers:
+    - "Ils produisent de l'ATP"
+    - "Ils contiennent des enzymes digestives acides qui degradent les membranes si liberes"
+    - "Ils stockent l'ADN"
+    - "Ils fabriquent des proteines"
+    correctIndex: 1
+    difficulty: 2  - question: "La mitochondrie possede son propre ADN car :"
+    answers:
+    - "Elle en a besoin pour respirer"
+    - "Elle descend d'une ancienne bacterie endosymbiote"
+    - "C'est un vestige inutile"
+    - "Pour stocker des nutriments"
+    correctIndex: 1
+    difficulty: 3

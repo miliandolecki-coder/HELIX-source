@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e21, type: 3}
+  m_Name: Quiz_OGM
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Quiz.QuizData
+  entryId: ogm
+  title: "Quiz OGM"
+  questions:
+  - question: "Qu'est-ce qu'un OGM ?"
+    answers:
+    - "Un organisme sans ADN"
+    - "Un organisme dont le genome a ete modifie par genie genetique"
+    - "Un aliment bio"
+    - "Un produit chimique"
+    correctIndex: 1
+    difficulty: 0  - question: "Quelle bacterie sert de vecteur naturel pour transformer les plantes ?"
+    answers:
+    - "E. coli"
+    - "Agrobacterium tumefaciens"
+    - "Bacillus subtilis"
+    - "Salmonella"
+    correctIndex: 1
+    difficulty: 0  - question: "Quel OGM est resistant au glyphosate ?"
+    answers:
+    - "Le mais Bt"
+    - "Le soja Roundup Ready"
+    - "Le riz dore"
+    - "La pomme Arctic"
+    correctIndex: 1
+    difficulty: 0  - question: "Que produit le mais Bt ?"
+    answers:
+    - "Un herbicide"
+    - "Une toxine insecticide Cry"
+    - "Un vitamin"
+    - "Un pigment bleu"
+    correctIndex: 1
+    difficulty: 1  - question: "Quelle technique permet d'editer le genome sans transgenese ?"
+    answers:
+    - "La transgenese"
+    - "CRISPR-Cas9"
+    - "La mutation aleatoire"
+    - "Le clonage"
+    correctIndex: 1
+    difficulty: 1  - question: "Pourquoi l'UE regule-t-elle les OGM CRISPR différemment des USA ?"
+    answers:
+    - "L'UE les interdit"
+    - "L'UE considere toute modification du genome comme un OGM"
+    - "L'UE n'a pas de reglementation"
+    - "Les USA les interdisent"
+    correctIndex: 1
+    difficulty: 2  - question: "Quel est l'objectif du riz dore ?"
+    answers:
+    - "Resister aux insectes"
+    - "Enrichir l'endosperme en beta-carotene contre la cecite"
+    - "Resister au sel"
+    - "Produire de l'insuline"
+    correctIndex: 1
+    difficulty: 2  - question: "Pourquoi l'evaluation des OGM inclut-elle une etude environnementale ?"
+    answers:
+    - "Pour mesurer les rendements"
+    - "Pour evaluer les risques de flux de genes et d'impact sur la biodiversite"
+    - "Pour tester le gout"
+    - "Pour mesurer la couleur"
+    correctIndex: 1
+    difficulty: 2  - question: "Qu'est-ce que la coexistence en agriculture OGM ?"
+    answers:
+    - "Mele de toutes les especes"
+    - "Separation des filieres pour eviter la contamination croisee"
+    - "Culture en serre"
+    - "Rotation des cultures"
+    correctIndex: 1
+    difficulty: 3  - question: "Pourquoi la souverainete des semences est-elle un enjeu geopolitique ?"
+    answers:
+    - "Les semences sont gratuites"
+    - "Les brevets creent une dependance des pays en developpement"
+    - "Les semences sont illicites"
+    - "Il n'y a pas d'enjeu"
+    correctIndex: 1
+    difficulty: 3

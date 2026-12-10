@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e21, type: 3}
+  m_Name: Quiz_CRISPR
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Quiz.QuizData
+  entryId: crispr
+  title: "Quiz CRISPR"
+  questions:
+  - question: "Quelle molecule guide Cas9 vers la sequence cible ?"
+    answers:
+    - "Un ADN template"
+    - "Un ARN guide"
+    - "Une proteine chaperone"
+    - "Un lipide"
+    correctIndex: 1
+    difficulty: 0  - question: "Que fait Cas9 quand il reconnait sa cible ?"
+    answers:
+    - "Il copie l'ADN"
+    - "Il coupe les deux brins de l'ADN"
+    - "Il mute une base"
+    - "Il methyle l'ADN"
+    correctIndex: 1
+    difficulty: 0  - question: "A quoi sert le PAM (Protospacer Adjacent Motif) ?"
+    answers:
+    - "C'est le site de coupure"
+    - "C'est une sequence adjacente requise pour la reconnaissance"
+    - "C'est un co-facteur"
+    - "C'est un marqueur fluorescent"
+    correctIndex: 1
+    difficulty: 0  - question: "Quelle enzyme realise la coupure double brin ?"
+    answers:
+    - "L'ARN polymerase"
+    - "Cas9, une endonuclease"
+    - "La DNA ligase"
+    - "La primase"
+    correctIndex: 1
+    difficulty: 1  - question: "Quelle voie de reparation permet d'inserer une sequence precise ?"
+    answers:
+    - "NHEJ"
+    - "HDR (Homology-Directed Repair)"
+    - "Apoptose"
+    - "Epissage"
+    correctIndex: 1
+    difficulty: 1  - question: "Pourquoi les effets hors-cible (off-target) sont-ils un probleme ?"
+    answers:
+    - "Ils sont trop lents"
+    - "Ils coupent des sequences similaires et creent des mutations non desirees"
+    - "Ils coutent trop cher"
+    - "Ils necessitent un laser"
+    correctIndex: 1
+    difficulty: 2  - question: "Comment le base editing differe-t-il de Cas9 classique ?"
+    answers:
+    - "Il coupe deux fois"
+    - "Il convertit une base sans coupure double brin"
+    - "Il utilise de l'ARN"
+    - "Il ne fonctionne pas sur l'ADN"
+    correctIndex: 1
+    difficulty: 2  - question: "Quel systeme CRISPR cible l'ARN plutot que l'ADN ?"
+    answers:
+    - "Cas9"
+    - "Cas12"
+    - "Cas13"
+    - "Cpf1"
+    correctIndex: 2
+    difficulty: 2  - question: "Pourquoi l'edition germinale est-elle ethiquement controversée ?"
+    answers:
+    - "Elle est trop chere"
+    - "Les modifications sont heritables et affecteront les generations futures"
+    - "Elle ne fonctionne pas"
+    - "Elle est interdite par la physique"
+    correctIndex: 1
+    difficulty: 3  - question: "Dans quel type d'organisme le systeme CRISPR a-t-il ete decouvert ?"
+    answers:
+    - "Dans les cellules humaines"
+    - "Dans les bacteries"
+    - "Dans les levures"
+    - "Dans les plantes"
+    correctIndex: 1
+    difficulty: 3

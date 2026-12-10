@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e21, type: 3}
+  m_Name: Quiz_ARN
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Quiz.QuizData
+  entryId: arn
+  title: "Quiz ARN"
+  questions:
+  - question: "Quelle base remplace la thymine dans l'ARN ?"
+    answers:
+    - "Adenine"
+    - "Uracile"
+    - "Guanine"
+    - "Cytosine"
+    correctIndex: 1
+    difficulty: 0  - question: "Quelle est la difference principale entre ADN et ARN ?"
+    answers:
+    - "L'ARN est toujours double brin"
+    - "L'ARN contient de l'uracile et est generalement monobrin"
+    - "L'ARN ne contient pas de phosphate"
+    - "L'ARN est plus stable que l'ADN"
+    correctIndex: 1
+    difficulty: 1  - question: "Quel type d'ARN transporte les acides amines vers les ribosomes ?"
+    answers:
+    - "ARN messager"
+    - "ARN ribosomal"
+    - "ARN de transfert"
+    - "ARN guide"
+    correctIndex: 2
+    difficulty: 1  - question: "Pourquoi l'ARN est-il plus ephemere que l'ADN ?"
+    answers:
+    - "Il n'a pas de base azotee"
+    - "Son sucre ribose porte un OH en 2' qui favorise l'hydrolyse"
+    - "Il est toujours monobrin"
+    - "Il est plus petit"
+    correctIndex: 1
+    difficulty: 2  - question: "Un siARN agit en :"
+    answers:
+    - "Copiant l'ARNm"
+    - "S'appariant a l'ARNm cible pour bloquer sa traduction ou le degrader"
+    - "Coupant l'ADN"
+    - "Produisant des proteines"
+    correctIndex: 1
+    difficulty: 3

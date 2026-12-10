@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e01, type: 3}
+  m_Name: Codex_Chromosome
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Codex.CodexEntryData
+  id: chromosome
+  title: "Chromosome"
+  shortDescription: "L'ADN empaquete"
+  fullDescription: "Les chromosomes sont les structures qui empaquettent l'ADN dans le noyau cellulaire."
+  unlockLevel: 50
+  image: {fileID: 0}
+  deepSections:
+  - title: "Introduction"
+    subtitle: "L'unite physique de l'information hereditaire"
+    body: "Le chromosome est la structure qui empaquette l'ADN dans le noyau cellulaire. Si l'ADN est le texte genetique, le chromosome est le livre relie : il organise, compacte et protege l'information, et il garantit que chaque cellule fille recoit une copie complete lors de la division.\n\nChez l'Homme, il y a 46 chromosomes : 23 paires, dont 22 paires d'autosomes (chromosomes non sexuels) et une paire de chromosomes sexuels (XX chez la femme, XY chez l'homme). Chaque chromosome contient des centaines a des milliers de genes, soit au total environ 20 000 genes repartis sur l'ensemble du genome.\n\nLes chromosomes ne sont pas visibles en permanence : ils n'apparaissent sous forme filamenteuse dense qu'au moment de la division cellulaire (mitose ou meiosis), quand la chromatine se condense. Le reste du temps, l'ADN existe sous forme de chromatine diffuse, active pour la transcription."
+    image: {fileID: 0}
+  - title: "Historique"
+    subtitle: "D'une observation microscopique a la theorie chromosomique"
+    body: "En 1882, Walther Flemming observe pour la premiere fois les filaments qui se repartissent pendant la division cellulaire et les baptise chromatine (du grec chroma, couleur, car ils se colorent intensement). En 1888, Heinrich Waldeyer leur donne le nom de chromosome.\n\nTheodore Boveri, a partir d'experiences sur les oursins, montre que les chromosomes sont les vecteurs physiques de l'heredite : si l'on redistribue les chromosomes d'un oeuf en division, on obtient des embryons anormaux. En 1902, Walter Sutton et Theodor Boveri formulent la theorie chromosomique de l'heredite : les genes sont localises sur les chromosomes.\n\nEn 1910, Thomas Hunt Morgan confirme la theorie avec la mouche du vinaigre (Drosophila melanogaster) : il montre qu'un gene (celui de la couleur des yeux) est porte par un chromosome sexuel. La genetique des populations et la cartographie des genes suivent dans les annees 1920-1950.\n\nEn 1953, la decouverte de la structure en double helice de l'ADN par Watson et Crick explique enfin la nature chimique du support de l'information. En 2003, le projet Genome Humain publie la sequence complete des 3 milliards de paires de bases."
+    image: {fileID: 0}
+  - title: "Structure"
+    subtitle: "De l'ADN nu au chromosome condense"
+    body: "Un chromosome est compose d'une seule molecule d'ADN lineaire, dupliquee en deux chromatides soeurs avant la division, reliees au niveau du centromere.\n\nLe compactage se fait en plusieurs niveaux. D'abord, l'ADN s'enroule autour de proteines appelees histones : chaque nucleosome est un segment d'ADN enroule environ 1,7 tour autour d'un noyau de huit histones. Ces nucleosomes s'assemblent en une fibre de chromatine de 30 nm.\n\nEnsuite, la chromatine forme des boucles et des domaines topologiques associes (TAD) qui rapprochent des regions eloignees sur le fil mais fonctionnellement liees — par exemple un gene et son enhanceur. Pendant la division, cette structure se condense encore pour former le chromosome visible au microscope.\n\nLes extremites des chromosomes sont protegees par des sequences repetitives appelees telomeres, qui raccourcissent a chaque division. Le centromere est la region de constriction ou les chromatides soeurs restent attachees et ou s'attache le fuseau mitotique."
+    image: {fileID: 0}
+  - title: "Cycle cellulaire et division"
+    subtitle: "Comment les chromosomes se repartissent"
+    body: "Le cycle cellulaire alterne entre croissance (interphase : G1, S, G2) et division (mitose). Pendant la phase S, l'ADN est entierement replique : chaque chromosome passe de une a deux chromatides soeurs identiques.\n\nLa mitose (division equatoriale) repartit ensuite les chromatides soeurs entre deux cellules filles identiques : prophase (condensation), metaphase (alignement sur la plaque equatoriale), anaphase (separation des chromatides vers les poles), telophase (reformation des noyaux). Ce processus produit deux cellules diploides (2n = 46 chez l'Homme).\n\nLa meiosis est differente : elle produit quatre cellules haploides (n = 23) pour les gametes (spermatozoides et ovules). Elle comporte deux divisions successives. La premiere (meiose I) separe les chromosomes homologues ; la seconde (meiosis II) separe les chromatides soeurs. Un brassage aleatoire (ségrégation independante) et des echanges de segments (crossing-over) entre chromosomes homologues assurent la diversite genetique.\n\nCes mecanismes expliquent pourquoi chaque individu (sauf jumeau identique) est genetiquement unique : meme avec les memes parents, le melange des alleles est different a chaque conception."
+    image: {fileID: 0}
+  - title: "Le caryotype"
+    subtitle: "La carte des chromosomes d'une espece"
+    body: "Le caryotype est la representation ordonnee des chromosomes d'un individu, obtenue en analysant une cellule en metaphase. Les chromosomes sont numerotes par taille decroissante : le chromosome 1 est le plus grand, le chromosome 22 le plus petit chez l'Homme, suivi des chromosomes sexuels X et Y.\n\nLe caryotype revele les anomalies chromosomiques : trisomies (trois exemplaires d'un chromosome au lieu de deux), monosomies, deletions, duplications, translocations (echange de segments entre chromosomes non homologues) et inversions.\n\nExemples cliniques : la trisomie 21 (syndrome de Down) est due a la presence d'un chromosome 21 supplementaire ; le syndrome de Turner est une monosomie X (une seule copie du chromosome X chez une fille) ; le syndrome de Klinefelter est une trisomie XXY chez un garcon.\n\nLe caryotype est aussi un outil evolutif : le nombre et la forme des chromosomes varient enormement entre especes (de 2 chez une certain nematode a plusieurs centaines chez certaines plantes). Deux especes proches peuvent avoir des caryotypes tres differents, ce qui complique la comparaison directe des genomes."
+    image: {fileID: 0}
+  - title: "Applications modernes"
+    subtitle: "Du caryotype au sequencage complet"
+    body: "Le caryotypage classique (microscopie sur cellule en metaphase) reste utilise pour le diagnostic prénatal et certain cancers, mais les techniques moleculaires l'ont largement depasse.\n\nL'hybridation in situ par fluorescence (FISH) utilise des sondes fluorescentes pour visualiser des sequences specifiques sur les chromosomes : detection de microdeletions, identification de translocations, localisation de genes.\n\nLe sequencage de nouvelle generation (NGS) determine la sequence complete des 3 milliards de paires de bases. Le sequencage entier du genome (WGS) est desormais accessible cliniquement pour le diagnostic de maladies rares et le conseil genetique.\n\nLes chromosomes artificiels (YAC, BAC) permettent de cloner de grandes regions d'ADN humain dans des cellules hôtes pour des etudes fonctionnelles. Les chromosomes synthetiques (projet GP-write) visent a construire des genomes entiers de novo — une frontiere de la biologie synthetique.\n\nEn agriculture, l'analyse cytogenetique guide la creation de hybrides, la detection de plantes polyploides (blé, fraise) et l'amelioration des especes cultivees."
+    image: {fileID: 0}
+  - title: "Resume"
+    subtitle: "L'emballage le plus compact de l'information genetique"
+    body: "Le chromosome est la structure physique qui empaquette l'ADN dans le noyau : il compact 2 metres de fil en quelques micrometres, protege l'information et garantit sa repartition equitable lors de la division cellulaire.\n\nSon histoire est inséparable de la genetique : de Flemming a Morgan, de la theorie chromosomique au Genome Humain, le chromosome a ete le support de toutes les grandes decouvertes. Sa structure — chromatine, histones, centromere, telomeres — reflete une ingenierie moleculaire d'une elegance remarquable.\n\nLes anomalies chromosomiques sont une cause majeure de maladies genetiques et de troubles du developpement ; leur detection par caryotypage, FISH ou sequencage guide le diagnostic et le conseil familial.\n\nProchaine fiche du Codex : la mutation, le moteur de la diversite et parfois de la maladie."
+    image: {fileID: 0}

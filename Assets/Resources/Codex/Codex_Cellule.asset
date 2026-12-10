@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e01, type: 3}
+  m_Name: Codex_Cellule
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Codex.CodexEntryData
+  id: cellule
+  title: "Cellule"
+  shortDescription: "L'unite de base du vivant"
+  fullDescription: "La cellule est l'unite structurale et fonctionnelle de tous les etres vivants."
+  unlockLevel: 25
+  image: {fileID: 0}
+  deepSections:
+  - title: "Introduction"
+    subtitle: "La plus petite unite capable de vivre"
+    body: "La cellule est l'unite de base de tous les etres vivants, du plus simple des bacteries a l'elephant. Tout organisme est compose de cellules, et toute cellule provient d'une autre cellule — c'est la fameuse loi de biogenese.\n\nUne cellule, c'est un espace membranaire etroit — quelques micrometres de diametre — dans lequel cohabitent l'information genetique (ADN), la machinerie de production (ribosomes), les organites (mitochondries, noyau...) et un milieu aqueux appele cytoplasme.\n\nLa cellule n'est pas un simple contenant passif : c'est une usine microscopique qui produit ses propres proteines, genere son energie, copie son ADN, communique avec ses voisines et se divise. Chaque processus de la vie — digestion, respiration, reproduction, immunite — se deroule au niveau cellulaire."
+    image: {fileID: 0}
+  - title: "Historique"
+    subtitle: "De la lentille a la biologie moderne"
+    body: "C'est Robert Hooke qui, en 1665, observe des alvéoles vides dans un echantillon de liege et les baptise cellula — les petites chambres. Il ne sait pas encore qu'il observe les vestiges de cellules mortes.\n\nEn 1838-1839, Matthias Schleiden et Theodor Schwann formulent la theorie cellulaire : tous les etres vivants sont composés de cellules, et la cellule est l'unite fondamentale de la vie. Rudolf Virchow ajoute en 1855 le principe omnis cellula e cellula : toute cellule provient d'une autre cellule.\n\nAu XXe siecle, la microscopie electronique revele l'ultrastructure : organites, membranes, filaments du cytosquelette. L'ADN est localise dans le noyau (Oswald Avery, 1944). La biologie moleculaire des annees 1950-60 decrit la synthese des proteines dans les ribosomes cytoplasmique.\n\nAujourd'hui, la biologie cellulaire integre genetique, biochimie et physique pour comprendre comment une cellule decide de se diviser, de mourir (apoptose) ou de se specialiser."
+    image: {fileID: 0}
+  - title: "Types de cellules"
+    subtitle: "Procaryotes et eucaryotes : deux grands plans"
+    body: "On distingue deux grands types cellulaires, separes il y a environ 2 milliards d'annees.\n\nLes cellules procaryotes (bacteries, archees) sont les plus anciennes et les plus simples : pas de noyau delimite par une membrane, l'ADN flotte librement dans le cytoplasme, les organites sont absents ou primitifs. Leur taille est de l'ordre du micron.\n\nLes cellules eucaryotes (animaux, plantes, champignons, protistes) possedent un noyau membraneux qui protege l'ADN, ainsi qu'un compartimentage interne : mitochondries, reticulum endoplasmique, Golgi, lysosomes, peroxysomes. Leur taille est de 10 a 100 microns, soit 10 a 100 fois plus grande qu'une bacterie.\n\nChez les eucaryotes, on distingue encore les cellules animales (membrane souple, centrioles, lysosomes) des cellules vegetales (paroi de cellulose, chloroplastes, grande vacuole). Ces differences refletent des strategies de vie differentes : la cellule vegetale produit sa propre nourriture par photosynthese et maintient sa forme par une paroi rigide."
+    image: {fileID: 0}
+  - title: "Les organites"
+    subtitle: "Les organes de la cellule"
+    body: "Les cellules eucaryotes sont des usines compartimentees, chaque compartiment ayant une fonction precise.\n\n- Le noyau : contient l'ADN, protege par une double membrane percee de pores nucleaires. C'est la salle des machines genetique.\n- Les mitochondries : produisent l'ATP, la monnaie energetique de la cellule, par respiration cellulaire. Elles possedent leur propre ADN — vestige d'une ancienne symbiose bacterienne.\n- Les ribosomes : assemblent les proteines a partir de l'ARNm ; ils flottent librement ou sont ancrés au reticulum endoplasmique.\n- Le reticulum endoplasmique : reseau membranaire ou les proteines et lipides sont synthetises et modifies ; le RE rugueux est parseme de ribosomes.\n- L'appareil de Golgi : emballe, trie et expedie les molecules vers leur destination.\n- Les lysosomes : contiennent des enzymes digestives qui recyclent les dechets cellulaires ; leur dysfonctionnement cause des maladies graves.\n\nChaque organite est delimite par une membrane lipidique, parfois double, qui controle les echanges de matiere."
+    image: {fileID: 0}
+  - title: "Fonctionnement"
+    subtitle: "Metabolisme, division et communication"
+    body: "Une cellule vivante maintient un equilibre delicate : elle consomme de l'energie pour fabriquer ses composants, elimine ses dechets et copie son ADN avant de se diviser.\n\nLe metabolisme est l'ensemble des reactions chimiques qui produisent l'energie (catabolisme) et les molecules de construction (anabolisme). La glycolyse dans le cytoplasme degrade le glucose en pyruvate ; les mitochondries completent la degradation par le cycle de Krebs et la chaine respiratoire pour produire ~30 molecules d'ATP par glucose.\n\nLa division cellulaire (mitose) duplique l'ADN puis repartit les chromosomes entre deux cellules filles identiques. Dans les cellules sexuelles, la meiosis produit des gametes haploides avec un melange aleatoire des alleles.\n\nLes cellules communiquent par des signaux : hormones, neurotransmetteurs, contacts membranaires (jonctions), messages electriques. Une cellule musculaire recoit une impulsion nerveuse ; une cellule immunitaire reconnait un antigen ; une cellule vegetale repond a la lumiere par phototropisme.\n\nEnfin, la cellule peut mourir de facon programmee (apoptose) — processus essentiel au developpement et a la defense contre le cancer."
+    image: {fileID: 0}
+  - title: "Applications modernes"
+    subtitle: "La cellule comme outil therapeutique et industriel"
+    body: "La culture cellulaire permet de produire des proteines therapeutiques : insuline, anticorps monoclonaux, facteurs de croissance. Des cellules CHO (ovaires de hamster) cultivees en cuve produisent des anticorps contre le cancer ou la Covid-19 a grande echelle.\n\nLa therapie cellulaire utilise des cellules vivantes comme medicament : les CAR-T injectent des lymphocytes T modifies en laboratoire pour detruire les cellules tumorales ; la greffe de moelle osseuse remplace les cellules souches hematopoietiques.\n\nL'edition de genome (CRISPR) s'applique directement dans les cellules en culture pour creer des modeles de maladies (cellules patient reprogrammees en iPS), tester des medicaments ou produire des cellules corrigees.\n\nEn agriculture, les cellules vegetales en culture (embryons, protoplastes) servent au clonage, a la selection variétale et à la production de metabolites (taxol, artemisinine). Les biocarburants utilisent des algues unicellulaires productrices d'huile."
+    image: {fileID: 0}
+  - title: "Resume"
+    subtitle: "L'usine microscopique qui fait la vie"
+    body: "La cellule est la plus petite unite autonome capable de maintenir la vie : elle possede son ADN, sa machinerie energetique, son systeme de communication et sa capacite de se reproduire. Tout ce qui caracterise un etre vivant — metabolisme, croissance, reproduction, reponse aux stimuli — se deroule au niveau cellulaire.\n\nLa distinction procaryote/eucaryote reflete deux strategies evolutives : simplicite et rapidite d'un cote, compartimentation et specialisation de l'autre. L'eucaryote a gagne la complexite qui a permis le developpement, le cerveau et la conscience.\n\nComprendre la cellule, c'est comprendre la base de toutes les biotechnologies : culture, edition genetique, thérapie cellulaire, medecine personnalisee. Prochaine fiche du Codex : le chromosome, l'unite d'empaquetage de l'ADN."
+    image: {fileID: 0}

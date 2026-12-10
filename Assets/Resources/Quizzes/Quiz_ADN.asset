@@ -1,0 +1,97 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e21, type: 3}
+  m_Name: Quiz_ADN
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Quiz.QuizData
+  entryId: adn
+  title: "Quiz ADN"
+  questions:
+  - question: "Quelle base est complementaire de A ?"
+    answers: ["G", "C", "T", "U"]
+    correctIndex: 2
+    difficulty: 0
+  - question: "Combien de bases azotees differentes l'ADN utilise-t-il ?"
+    answers: ["2", "4", "6", "8"]
+    correctIndex: 1
+    difficulty: 0
+  - question: "Comment est organisee l'ADN dans la cellule ?"
+    answers: ["En une seule chaine lineaire", "En double helice", "En spirale triple", "En feuillet plie"]
+    correctIndex: 1
+    difficulty: 0
+  - question: "Si un brin d'ADN porte la sequence ATCG, que porte le brin complementaire ?"
+    answers: ["TAGC", "ATCG", "UAGC", "GCTA"]
+    correctIndex: 0
+    difficulty: 1
+  - question: "Pourquoi l'ADN forme-t-il une double helice ?"
+    answers:
+    - "Pour stocker deux fois plus d'information"
+    - "Pour proteger les bases et assurer la stabilite"
+    - "Pour se repliquer deux fois plus vite"
+    - "Par simple hasard evolutif"
+    correctIndex: 1
+    difficulty: 1
+  - question: "Quelle difference majeure distingue l'ARN de l'ADN ?"
+    answers:
+    - "L'ARN contient de l'uracile et est generalement monobrin"
+    - "L'ARN ne contient aucune base azotee"
+    - "L'ARN est toujours double brin"
+    - "L'ARN ne peut pas coder de proteines"
+    correctIndex: 0
+    difficulty: 1
+  - question: "Une deletion d'une seule base dans un gene est grave car :"
+    answers:
+    - "Elle supprime toujours le gene entier"
+    - "Elle decale le cadre de lecture de tous les codons en aval"
+    - "Elle n'a aucun effet sur la proteine"
+    - "Elle ajoute une base complementaire"
+    correctIndex: 1
+    difficulty: 2
+  - question: "Pourquoi la replication synthetise-t-elle un brin de facon discontinue (fragments d'Okazaki) ?"
+    answers:
+    - "Pour economiser de l'energie"
+    - "Parce que la polymerase ne synthetise que dans le sens 5' vers 3'"
+    - "Parce que l'ADN est trop long"
+    - "Pour creer des mutations"
+    correctIndex: 1
+    difficulty: 2
+  - question: "Que revele la regle de Chargaff (A=T et G=C) ?"
+    answers:
+    - "Que les bases sont identiques entre especes"
+    - "Que les deux brins sont complementaires"
+    - "Que l'ADN est circular"
+    - "Que les mutations sont rares"
+    correctIndex: 1
+    difficulty: 2
+  - question: "Pourquoi les regions riches en G-C ont-elles une temperature de fusion plus elevee ?"
+    answers:
+    - "G et C sont plus grosses"
+    - "G-C forment trois liaisons hydrogene contre deux pour A-T"
+    - "G-C sont plus legers"
+    - "Il n'y a pas de difference"
+    correctIndex: 1
+    difficulty: 3
+  - question: "Une mutation silencieuse est une mutation qui :"
+    answers:
+    - "Ne change pas la sequence d'ADN"
+    - "Change un codon sans changer l'acide amine"
+    - "Detruit toujours le gene"
+    - "Est toujours benefique"
+    correctIndex: 1
+    difficulty: 3
+  - question: "L'ADN peut rester intact des millions d'annees grace a :"
+    answers:
+    - "Sa charge negative"
+    - "Le squelette phosphodiester, l'appariement et les systemes de reparation"
+    - "Sa forme lineaire"
+    - "La presence de l'ARN"
+    correctIndex: 1
+    difficulty: 3

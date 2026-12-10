@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e21, type: 3}
+  m_Name: Quiz_Evolution
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Quiz.QuizData
+  entryId: evolution
+  title: "Quiz Evolution"
+  questions:
+  - question: "Qui a formule la theorie de la selection naturelle ?"
+    answers:
+    - "Lamarck"
+    - "Darwin"
+    - "Mendel"
+    - "Wallace seul"
+    correctIndex: 1
+    difficulty: 0  - question: "Quel mecanisme cree les nouvelles variations genetiques ?"
+    answers:
+    - "La selection"
+    - "La mutation"
+    - "La reproduction asexuee"
+    - "L'extinction"
+    correctIndex: 1
+    difficulty: 0  - question: "Que signifie 'survie du plus apte' ?"
+    answers:
+    - "Le plus fort survit"
+    - "Le mieux adapte a son environnement survit"
+    - "Le plus grand survit"
+    - "Le plus rapide survit"
+    correctIndex: 1
+    difficulty: 1  - question: "Quelle preuve de l'evolution est fournie par les fossiles ?"
+    answers:
+    - "Ils montrent une creation recente"
+    - "Ils montrent une progression des especes simples aux complexes avec des formes de transition"
+    - "Ils prouvent que les especes sont fixes"
+    - "Ils ne prouvent rien"
+    correctIndex: 1
+    difficulty: 1  - question: "Qu'est-ce que la derive genetique ?"
+    answers:
+    - "Un changement directionnel"
+    - "Un changement aleatoire des frequences alleliques"
+    - "Une selection naturelle"
+    - "Une mutation"
+    correctIndex: 1
+    difficulty: 1  - question: "Pourquoi les phalenes du bouleau sont-ils un exemple de selection ?"
+    answers:
+    - "Ils sont toxiques"
+    - "Leur couleur s'est adaptee au camouflage sur les troncs ensoyes par la pollution"
+    - "Ils ont des ailes"
+    - "Ils volent vite"
+    correctIndex: 1
+    difficulty: 2  - question: "Quelle difference entre selection directionnelle et stabilisante ?"
+    answers:
+    - "La directionnelle favorise la moyenne"
+    - "La directionnelle favorise une extreme, la stabilisante favorise la moyenne"
+    - "La stabilisante favorise une extreme"
+    - "Il n'y a pas de difference"
+    correctIndex: 1
+    difficulty: 2  - question: "Pourquoi la resistance aux antibiotiques est-elle une evolution ?"
+    answers:
+    - "Parce que les bacteries apprennent"
+    - "Parce que des mutations confèrent la resistance et la selection par l'antibiotique les favorise"
+    - "Parce que l'antibiotique est faible"
+    - "Parce que les bacteries mutent volontairement"
+    correctIndex: 1
+    difficulty: 2  - question: "Que propose l'equilibre ponctue ?"
+    answers:
+    - "L'evolution est toujours graduelle"
+    - "Les especes evoluent par longues stases entrecoupees de changements rapides"
+    - "L'evolution est aleatoire"
+    - "Les especes n'evoluent pas"
+    correctIndex: 1
+    difficulty: 3  - question: "Pourquoi la persistence de la lactase est-elle un exemple d'evolution convergente ?"
+    answers:
+    - "Elle est unique"
+    - "La meme mutation est apparue independamment dans plusieurs populations humaines"
+    - "Elle est recente"
+    - "Elle est artificielle"
+    correctIndex: 1
+    difficulty: 3

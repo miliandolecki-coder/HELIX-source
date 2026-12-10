@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e01, type: 3}
+  m_Name: Codex_ARN
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Codex.CodexEntryData
+  id: arn
+  title: "ARN"
+  shortDescription: "Le messager de la cellule"
+  fullDescription: "L'ARN (acide ribonucleique) est une molecule essentielle, cousine de l'ADN."
+  unlockLevel: 10
+  image: {fileID: 0}
+  deepSections:
+  - title: "Introduction"
+    subtitle: "La molecule qui fait le lien entre l'information et la vie"
+    body: "L'ARN (acide ribonucleique) est une molecule courbe, souvent monobrin, qui joue un role central dans l'expression des genes. Si l'ADN est le plan d'architecture stocke dans le coffre-fort nucleaire, l'ARN est le messager qui sort du coffre pour guider les ouvriers — les ribosomes — dans la fabrication des proteines.\n\nContrairement a l'ADN qui est quasi immuable, l'ARN est une molecule dynamique : elle est synthetisee, modifiee, transportee, traduite puis detruite en permanence. C'est cette plasticite qui lui permet d'intervenir a presque tous les niveaux de la biologie, de la regulation des genes a la catalyse enzymatique.\n\nLe genome humain code pour des dizaines de milliers de molecules d'ARN differentes. Certaines sont tres abondantes (les ARN ribosomaux representent la majorite de l'ARN cellulaire), d'autres sont rares mais cruciales, comme les microARN qui regulent l'expression des genes."
+    image: {fileID: 0}
+  - title: "Historique"
+    subtitle: "D'une hypothese audacieuse a une molecule primordiale"
+    body: "L'existence de l'ARN a ete soupconnee des les annees 1940, mais ce n'est qu'en 1956 que les biochimistes Alexander Rich et Deborah Solomon isolent et caracterisent l'acide ribonucleique. En 1961, Marshall Nirenberg et Heinrich Matthaei realisent une experience revolutionnaire : ils synthétisent des ARN artificiels de sequence connue et observent quelles proteines ils produisent — naissant ainsi le decipherage du code genetique.\n\nEn 1968, le prix Nobel de physiologie ou medecine recompense Nirenberg, Har Gobind Khorana et Robert Holley pour leurs travaux sur le code genetique et la structure de l'ARN de transfert.\n\nLes annees 1980 et 1990 revelent les ribozymes : des molecules d'ARN capables de catalyser des reactions chimiques, une fonction que l'on croyait reservee aux proteines. Cette decouverte renforce l'hypothese du monde a ARN : avant l'ADN et les proteines, l'ARN aurait ete la molecule centrale de la premiere vie sur Terre."
+    image: {fileID: 0}
+  - title: "Structure"
+    subtitle: "Une cousine proche, mais pas identique, de l'ADN"
+    body: "L'ARN ressemble a l'ADN, mais avec trois differences chimiques fondamentales.\n\n- Le sucre : l'ARN contient du ribose (avec un atome d'oxygene supplementaire sur le carbone 2') au lieu du desoxyribose. Cet oxygene rend l'ARN plus reactif et plus facile a hydrolyser — il est donc plus ephemere que l'ADN.\n- La base : l'ARN contient de l'uracile (U) a la place de la thymine (T). U s'apparie avec A, tout comme T, mais sa presence permet a la cellule de distinguer les deux molecules.\n- La forme : l'ARN est generalement monobrin, capable de se replier sur lui-meme pour former des structures secondaires (tiges-boucles, epingles a cheveux) essentielles a sa fonction.\n\nL'ARN peut aussi former des appariements intramoleculaires : ses regions complementaires s'apparient entre elles, ce qui lui donne une structure tridimensionnelle complexe — indispensable pour l'ARN de transfert et les ribozymes."
+    image: {fileID: 0}
+  - title: "Les types d'ARN"
+    subtitle: "Une famille de molecules aux metiers tres differents"
+    body: "L'ARN n'est pas une molecule unique mais une grande famille. Les principaux types sont :\n\n- ARN messager (ARNm) : copie de l'information genetique, transporte du noyau vers les ribosomes pour guider la synthese des proteines.\n- ARN de transfert (ARNt) : molecules en forme de feuille de trêfle qui apportent les acides amines aux ribosomes et assurent la lecture correcte du code genetique.\n- ARN ribosomal (ARNr) : composant structurel des ribosomes, la machinerie qui assemble les proteines ; certains ARNr ont meme une activite catalytique (ribozyme).\n- MicroARN et petits ARN interférents (siARN) : regulent l'expression des genes en bloquant ou degradant les ARNm cibles.\n- ARN guides (CRISPR) : dirigent l'enzyme Cas9 vers la sequence d'ADN a couper.\n- ARN longs non codants : impliques dans la regulation epigenetique et l'organisation du genome.\n\nCette diversite fait de l'ARN un outil therapeutique majeur : on peut desactiver un gene pathogene avec un siARN, ou corriger une mutation avec un ARN guide."
+    image: {fileID: 0}
+  - title: "Fonctionnement"
+    subtitle: "De la transcription a la traduction"
+    body: "L'ARN messager est produit par transcription : l'enzyme ARN polymerase lit un brin d'ADN (le brin template) et synthetise un ARN complementaire, en remplacant T par U. Ce processus commence au niveau du promoteur du gene et s'arrete a un signal de terminaison.\n\nL'ARNm naissant (pre-ARNm) subit ensuite un epissage : les introns sont elimines et les exons assembles, parfois de facon alternative pour produire plusieurs proteines a partir d'un meme gene. L'ARNm mature est cappe en 5' (coiffe) et polyadenyle en 3' (queue poly-A), deux modifications qui stabilisent la molecule et favorisent sa traduction.\n\nL'ARNm est exporte vers le cytoplasme, ou il est traduit par les ribosomes. L'ARNt lit chaque codon (3 bases) de l'ARNm et apporte l'acide amine correspondant. La chaine polypeptidique se construit acide amine par acide amine jusqu'au codon stop.\n\nL'ARN est aussi regulateur : les microARN se lient aux ARNm cibles et en bloquent la traduction ou accelerent leur degradation — un mecanisme fin de controle de l'expression genetique."
+    image: {fileID: 0}
+  - title: "Applications modernes"
+    subtitle: "L'ARN comme outil medical et scientifique"
+    body: "Les vaccins a ARN messenger ont change la medecine : au lieu d'injecter un antigen ou un virus attenue, on injecte un ARNm qui ordonne a nos cellules de produire l'antigen nous-mêmes. Les vaccins Pfizer-BioNTech et Moderna contre la Covid-19 en sont la demonstration la plus spectaculairement rapide.\n\nLa therapie par ARNm permet aussi de produire des proteines therapeutiques : on peut coder pour un anticorps, une enzyme ou un facteur de croissance directement dans les cellules du patient. Des essais cliniques sont en cours pour des cancers, des maladies rares et des maladies cardiovasculaires.\n\nLes siARN (ARN interférents) permettent de desactiver un gene specifique : des medicaments comme le patisiran (traitement de l'amylose hereditaire) utilisent cette strategie pour reduire la production d'une proteine toxique.\n\nEn recherche, l'ARN est indispensable : la PCR utilise des amorces ARN, le RNA-seq mesure l'expression de tous les genes, et les ribozymes sont etudiees comme catalyseurs therapeutiques."
+    image: {fileID: 0}
+  - title: "Resume"
+    subtitle: "L'ARN, colonne vertebrale de l'expression genetique"
+    body: "L'ARN est la molecule qui relie l'information stockee dans l'ADN a la fabrication des proteines qui font fonctionner la cellule. Sans ARN, le genome resterait un texte inerte : c'est l'ARN qui le lit, le copie, le transporte et le traduit.\n\nSa structure simple (monobrin, uracile, ribose) cache une diversite enorme : messager, transporteur, catalyseur, regulateur, outil d'edition genetique. Chaque type d'ARN a un role precis dans la cascade de l'information.\n\nLes applications therapeutiques de l'ARN explosent : vaccins, therapies geniques, regulation de l'expression, diagnostic. La molecule qui etait autrefois consideree comme un simple intermediaire est desormais l'un des outils les plus prometteurs de la medecine moderne.\n\nProchaine etape du Codex : la cellule, l'usine microscopique ou tout cela se deroule."
+    image: {fileID: 0}

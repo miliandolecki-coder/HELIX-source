@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e01, type: 3}
+  m_Name: Codex_OGM
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Codex.CodexEntryData
+  id: ogm
+  title: "OGM"
+  shortDescription: "Organismes genetiquement modifies"
+  fullDescription: "Un OGM est un etre vivant dont le patrimoine genetique a ete modifie par genie genetique."
+  unlockLevel: 150
+  image: {fileID: 0}
+  deepSections:
+  - title: "Introduction"
+    subtitle: "Quand l'homme reecrit le code de la vie"
+    body: "Un OGM (Organisme Genetiquement Modifie) est un etre vivant — plante, animal ou micro-organisme — dont le genome a ete modifie par genie genetique pour lui conférer des caracteres nouveaux. La modification peut consister a insérer un gene etranger (transgenese), a inactiver un gene (knock-out) ou a editer precisement une sequence (CRISPR).\n\nLes OGM ne sont pas un concept nouveau : l'agriculture et l'elevage pratiquent la selection artificielle depuis des millenaires. Mais les techniques modernes permettent des modifications directes et precises du genome, impossibles par le croisement classique.\n\nEn 2024, les OGM representent environ 200 millions d'hectares de cultures dans le monde, principalement du soja, du mais, du coton et du colza. La question n'est plus de savoir si les OGM existent, mais comment les evaluer, les reglementer et les utiliser de maniere durable."
+    image: {fileID: 0}
+  - title: "Historique"
+    subtitle: "Des premiers modeles aux cultures mondiales"
+    body: "Les fondations de la biotechnologie vegetale datent des annees 1970-1980 : discovery de l'Agrobacterium tumefaciens, bacterie qui transfere naturellement des genes aux plantes, et developpement des vecteurs binaires. En 1983, les premiers OGM vegetaux sont crees : des plantes de tabac et de tomate exprimentant un gene bacterien de resistance a un antibiotique.\n\nEn 1994, la tomate Flavr Savr est le premier OGM commercialise (resistance a l'amollissement). En 1996, le soja Roundup Ready (resistant au glyphosate) et le mais Bt (resistant aux insectes) lancent l'ere des grandes cultures transgeniques.\n\nLes annees 2000 voient l'expansion rapide : coton Bt en Inde et en Chine, canola au Canada, riz dore (enrichi en beta-carotene) en Asie du Sud-Est. Les firmes Monsanto, Syngenta et Bayer dominent le marche.\n\nDans les annees 2010, CRISPR ouvre une nouvelle ère : des OGM sans transgenese, par edition precise du genome. Les reglementations divergent : les USA exemptent les OGM CRISPR de la regulation transgenique, l'UE les considere comme des OGM."
+    image: {fileID: 0}
+  - title: "Techniques de modification"
+    subtitle: "Comment on modifie un genome"
+    body: "La transgenese est la technique classique : on insère un gene etranger (souvent d'une autre espece) dans le genome de l'organisme. Chez les plantes, on utilise Agrobacterium tumefaciens comme vecteur naturel, ou la biolistique (bombardement de particules d'or ou de tungstene enrobees d'ADN).\n\nLes methodes sans vecteur incluent l'electroporation (des impulsions electriques permeabilisent les cellules pour laisser entrer l'ADN), la microinjection (injection directe dans le noyau ou le cytoplasme) et la transformation par protoplastes (cellules vegetales sans paroi).\n\nCRISPR-Cas9 permet l'edition precise : on peut inactiver un gene (knock-out), corriger une mutation ou insérer une petite sequence, sans necessarily ajouter de gene etranger. C'est ce qu'on appelle l'edition du genome — les plantes obtenues peuvent etre reglementees différemment selon les pays.\n\nLes techniques de silencing (ARN interférent) permettent de reduire l'expression d'un gene sans le supprimer definitivement — une modification reversible utilisee pour tester des fonctions geniques."
+    image: {fileID: 0}
+  - title: "Exemples d'OGM"
+    subtitle: "Des plantes, des animaux, des microbes modifies"
+    body: "Plantes : le soja Roundup Ready exprime une enzyme bacterienne (EPSPS modifiee) qui rend la plante tolerate au glyphosate ; le mais Bt produit une toxine insecticide (Cry) qui tue les chenilles ; le riz dore accumule du beta-carotene dans l'endosperme pour prevenir la cecite ; le canola est resistant aux herbicides ; des pommes Arctic ne brunissent pas a la coupe.\n\nAnimaux : le saumon AquAdvantage pousse deux fois plus vite grace a un gene d'hormone de croissance ; les porcs resistants a la peste africaine (PRRS) ont un gene knockout ; les vaches laitières expriment des proteines humaines dans leur lait pour produire des medicaments ; des poules sont modifiees pour resister a la grippe aviaire.\n\nMicro-organismes : des levures modifiees produisent de l'insuline, de l'arterenol et d'autres medicaments ; des bacteries modifiees produisent des biocarburants, des enzymes industrielles et des biomateriaux ; des algues transgeniques produisent des hydrocarbures.\n\nPlantes ornementales : des roses bleues (introduit de genes de delphinium/petunia), des chrysanthèmes et des oeillets avec des couleurs nouvelles, des pelargoniums a floraison prolongee."
+    image: {fileID: 0}
+  - title: "Evaluation et securite"
+    subtitle: "Comment on teste un OGM avant commercialisation"
+    body: "Avant commercialisation, un OGM doit passer par une evaluation rigoureuse : caracterisation moleculaire (combien de copies du gene insere, ou il s'est integre), evaluation toxicologique (le produit est-il sur pour la consommation), evaluation environnementale (impact sur la biodiversite, flux de genes vers les especes sauvages) et evaluation nutritionnelle (valeur nutritive comparee).\n\nLes agences reglementaires (EFSA en Europe, FDA/USDA aux USA, ANSES en France) exigent des donnees sur la stabilite de l'expression, l'absence d'allergenes nouveaux, la coexistence avec les especes non modifiees et la traçabilité.\n\nLes etudes long terme sont rares : la plupart des evaluations durent 2-3 ans sur des generations successives. Des controverses persistent sur les effets subtiles (allergenite, impact sur le microbiote intestinal, effets epigenetiques) et sur la transparence des donnees industrielles.\n\nLe principe de precaution s'applique differemment selon les pays : l'Europe exige une autorisation cas par cas, les USA partent du principe que l'OGM est sur sauf preuve du contraire, les pays en developpement adoptent des positions variees."
+    image: {fileID: 0}
+  - title: "Debats et regulation"
+    subtitle: "Entre innovation, precaution et souverainete"
+    body: "Le debat sur les OGM oppose plusieurs visions. Les partisans mettent en avant les benefices : augmentation des rendements, reduction des pesticides, lutte contre la famine (riz dore), adaptation au changement climatique. Les opposants soulignent les risques potentiels : allergenicite, contamination des especes sauvages, monopole des semences, dependance des agriculteurs aux firmes.\n\nLa question de l'etiquetage divise : l'UE exige l'etiquetage des produits contenant des OGM (>0,9 %), les USA n'imposent pas d'etiquetage obligatoire (volontariat), la Chine exige l'etiquetage pour les produits importes.\n\nLa souverainete alimentaire est un enjeu geostrategique : les pays qui dependentent des semences etrangeres (souvent brevetees par des firmes americaines ou europeennes) sont vulnerables. Des initiatives comme le reseau international de semences paysannes (Navdanya en Inde) tentent de preserver la diversite genetique locale.\n\nCRISPR brouille les cartes : si un OGM CRISPR sans gene etranger est-il un OGM ? La reglementation est en evolution, avec des approches differentes selon les pays."
+    image: {fileID: 0}
+  - title: "Etat des lieux"
+    subtitle: "Les chiffres de la biotechnologie agricole"
+    body: "En 2023, environ 200 millions d'hectares de cultures OGM sont cultives dans le monde, sur 29 pays. Les USA, le Bresil, l'Argentine, l'Inde et le Canada dominent le marche.\n\nLe soja represente environ 50 % des surfaces OGM mondiales, suivi du mais (30 %), du coton (15 %) et du colza (5 %). Les caracteres dominants sont la tolerance aux herbicides (glyphosate, glufosinate) et la resistance aux insectes (Bt).\n\nEn Europe, la culture d'OGM est marginale : seuls quelques pays (Espagne, Portugal) cultivent du mais Bt ; la plupart des importations de soja et maïs OGM viennent d'Amerique et d'Asie pour l'alimentation animale.\n\nLes tendances actuelles : reduction des caracteres herbicides (remplaces par des traits nutritionnels, resistance aux maladies, tolerance a la secheresse), developpement des OGM CRISPR (plus acceptes dans certains pays), recherche sur les cultures orphelines (sorgho, mil, manioc) pour les pays en developpement."
+    image: {fileID: 0}
+  - title: "Resume"
+    subtitle: "La promesse et les precautions de l'ingenierie genetique"
+    body: "Les OGM sont des organismes dont le genome a ete modifie par genie genetique : transgenese classique, knockout, ou edition CRISPR. Ils existent depuis quarante ans et couvrent des millions d'hectares de cultures mondiales.\n\nLeur evaluation suit des protocoles stricts (toxicologie, allergenicite, environnement), mais les debats persistent sur les risques a long terme, l'etiquetage, la souverainete des semences et l'equite d'acces. CRISPR brouille la distinction OGM/non-OGM.\n\nL'avenir des OGM dependra de la capacite a concilier innovation, precaution et justice environnementale : produire plus avec moins d'impact, adapter les cultures au changement climatique, et garantir l'acces des agriculteurs aux semences.\n\nProchaine fiche du Codex : l'evolution, le processus qui a cree toute cette diversite."
+    image: {fileID: 0}

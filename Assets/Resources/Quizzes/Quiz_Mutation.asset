@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e21, type: 3}
+  m_Name: Quiz_Mutation
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Quiz.QuizData
+  entryId: mutation
+  title: "Quiz Mutation"
+  questions:
+  - question: "Qu'est-ce qu'une mutation ?"
+    answers:
+    - "Une proteine defectueuse"
+    - "Une modification permanente de la sequence d'ADN"
+    - "Une erreur de transcription"
+    - "Une reparation genetique"
+    correctIndex: 1
+    difficulty: 0  - question: "Quelle mutation change un codon sans changer l'acide amine ?"
+    answers:
+    - "Nonsense"
+    - "Missense"
+    - "Silencieuse"
+    - "Frameshift"
+    correctIndex: 2
+    difficulty: 0  - question: "Une deletion d'une seule base dans un gene est grave car :"
+    answers:
+    - "Elle supprime le gene entier"
+    - "Elle decale le cadre de lecture de tous les codons en aval"
+    - "Elle n'a aucun effet"
+    - "Elle ajoute une base"
+    correctIndex: 1
+    difficulty: 1  - question: "Les rayons UV provoquent principalement :"
+    answers:
+    - "Des cassures de phosphodiester aleatoires"
+    - "Des dimeres de thymine"
+    - "Des insertions de bases"
+    - "Des translocations"
+    correctIndex: 1
+    difficulty: 1  - question: "Pourquoi la mutation CCR5-delta32 est-elle considere comme benefique ?"
+    answers:
+    - "Elle cause le sida"
+    - "Elle confere une resistance au VIH"
+    - "Elle augmente la fertilite"
+    - "Elle ameliore la vision"
+    correctIndex: 1
+    difficulty: 2  - question: "Quelle difference entre mutation et polymorphisme ?"
+    answers:
+    - "La mutation est toujours deletere"
+    - "Le polymorphisme est une mutation frequente dans la population"
+    - "Le polymorphisme est plus rare"
+    - "Il n'y a pas de difference"
+    correctIndex: 1
+    difficulty: 2  - question: "Une expansion de repeats (maladie de Huntington) est due a :"
+    answers:
+    - "Une substitution de base"
+    - "Une instabilite de replication par glissement"
+    - "Une deletion chromosomique"
+    - "Une translocation"
+    correctIndex: 1
+    difficulty: 3  - question: "Pourquoi la derive genetique est-elle plus forte dans les petites populations ?"
+    answers:
+    - "Parce qu'il y a plus de mutations"
+    - "Parce que l'echantillonnage aleatoire a un plus grand impact relatif"
+    - "Parce que la selection est plus faible"
+    - "Parce que les gènes sont plus courts"
+    correctIndex: 1
+    difficulty: 3

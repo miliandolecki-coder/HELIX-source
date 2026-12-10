@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6f9a2b3c4d5e6f7a8b9c0d1e2f3a4b5c, type: 3}
+  m_Name: ChapterDatabase
+  m_EditorClassIdentifier: 
+  chapters:
+  - chapterId: CH-01
+    displayName: ADN Fondamental
+    firstLevel: 1
+    lastLevel: 20
+  - chapterId: CH-02
+    displayName: Réplication
+    firstLevel: 21
+    lastLevel: 40
+  - chapterId: CH-03
+    displayName: ARN
+    firstLevel: 41
+    lastLevel: 60
+  - chapterId: CH-04
+    displayName: Mutation
+    firstLevel: 61
+    lastLevel: 80
+  - chapterId: CH-05
+    displayName: ARN
+    firstLevel: 81
+    lastLevel: 100
+    rnaMode: 1
+    requiredCompleted: 50

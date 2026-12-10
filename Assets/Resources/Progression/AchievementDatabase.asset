@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8e3f2a1b4c5d6e7f8091a2b3c4d5e6f7, type: 3}
+  m_Name: AchievementDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Progression.AchievementDatabase
+  achievements:
+  - id: ACH-01
+    displayName: "Débutant ADN"
+    description: "Terminer 1 niveau"
+    icon: "★"
+    condition: 0
+    threshold: 1
+    hidden: 0
+  - id: ACH-02
+    displayName: "Chercheur Junior"
+    description: "Terminer 10 niveaux"
+    icon: "◆"
+    condition: 0
+    threshold: 10
+    hidden: 0
+  - id: ACH-03
+    displayName: "Chercheur Confirmé"
+    description: "Terminer 50 niveaux"
+    icon: "◆"
+    condition: 0
+    threshold: 50
+    hidden: 0
+  - id: ACH-04
+    displayName: "Expert ADN"
+    description: "Terminer 100 niveaux"
+    icon: "★"
+    condition: 0
+    threshold: 100
+    hidden: 0
+  - id: ACH-05
+    displayName: "Persévérant"
+    description: "Finir 10 niveaux d'affilée sans échec"
+    icon: "●"
+    condition: 1
+    threshold: 10
+    hidden: 0
+  - id: ACH-06
+    displayName: "Maître ADN"
+    description: "Finir 50 niveaux d'affilée sans échec"
+    icon: "●"
+    condition: 1
+    threshold: 50
+    hidden: 0
+  - id: ACH-07
+    displayName: "Premier Niveau Expert"
+    description: "Réussir un niveau Expert"
+    icon: "▲"
+    condition: 2
+    threshold: 1
+    hidden: 0
+  - id: ACH-08
+    displayName: "Collectionneur"
+    description: "Débloquer tous les chapitres disponibles"
+    icon: "■"
+    condition: 3
+    threshold: 0
+    hidden: 0
+  - id: ACH-09
+    displayName: "Premier Quiz"
+    description: "Terminer un quiz du Codex"
+    icon: "?"
+    condition: 4
+    threshold: 1
+    hidden: 0
+  - id: ACH-10
+    displayName: "Premier 100 %"
+    description: "Obtenir 100 % a un quiz"
+    icon: "*"
+    condition: 5
+    threshold: 1
+    hidden: 0
+  - id: ACH-11
+    displayName: "Scientifique Junior"
+    description: "Terminer 10 quiz du Codex"
+    icon: "o"
+    condition: 4
+    threshold: 10
+    hidden: 0
+  - id: ACH-12
+    displayName: "Scientifique Confirme"
+    description: "Obtenir 5 scores parfaits aux quiz"
+    icon: "o"
+    condition: 5
+    threshold: 5
+    hidden: 0
+  - id: ACH-13
+    displayName: "Expert Genetique"
+    description: "Gagner 300 RP grace aux quiz"
+    icon: "^"
+    condition: 6
+    threshold: 300
+    hidden: 0
+  - id: ACH-14
+    displayName: "Maitre du Codex"
+    description: "Atteindre 100 % sur chaque fiche du Codex"
+    icon: "*"
+    condition: 7
+    threshold: 8
+    hidden: 0
+  - id: ACH-15
+    displayName: "Premier Laboratoire"
+    description: "Recuperer de l'energie via un quiz"
+    icon: "!"
+    condition: 8
+    threshold: 1
+    hidden: 0
+  - id: ACH-16
+    displayName: "Scientifique Perseverant"
+    description: "Recuperer 10 points d'energie"
+    icon: "("
+    condition: 9
+    threshold: 10
+    hidden: 0
+  - id: ACH-17
+    displayName: "Maitre de l'Energie"
+    description: "Consommer 30 points d'energie"
+    icon: "#"
+    condition: 10
+    threshold: 30
+    hidden: 0
+  - id: ACH-18
+    displayName: "Premier ARN"
+    description: "Terminer un puzzle en mode ARN"
+    icon: "?"
+    condition: 11
+    threshold: 1
+    hidden: 0
+  - id: ACH-19
+    displayName: "Expert ARN"
+    description: "Terminer 10 puzzles ARN"
+    icon: "o"
+    condition: 11
+    threshold: 10
+    hidden: 0
+  - id: ACH-20
+    displayName: "Maitre ARN"
+    description: "Terminer les 20 puzzles du chapitre ARN"
+    icon: "*"
+    condition: 11
+    threshold: 20
+    hidden: 0

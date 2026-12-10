@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e01, type: 3}
+  m_Name: Codex_Mutation
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Codex.CodexEntryData
+  id: mutation
+  title: "Mutation"
+  shortDescription: "Le moteur de la diversite"
+  fullDescription: "Une mutation est une modification permanente de la sequence d'ADN."
+  unlockLevel: 75
+  image: {fileID: 0}
+  deepSections:
+  - title: "Introduction"
+    subtitle: "Le changement permanent du texte genetique"
+    body: "Une mutation est une modification permanente de la sequence d'ADN d'un organisme. Elle peut concerner une seule base (mutation ponctuelle), un segment de gene ou un chromosome entier.\n\nLes mutations sont aleatoires : elles ne sont pas orientees vers un but. Elles surviennent par erreur lors de la replication, par exposition a des agents mutagenes (radiations, produits chimiques) ou par des elements mobiles du genome (transposons, retrovirus endogenes).\n\nLa plupart des mutations sont neutres ou legerement deleteres ; certaines sont benefiques (resistance aux maladies, adaptation a un nouvel environnement) et rares sont catastrophiques (cancers, maladies genetiques). C'est la selection naturelle qui fait ensuite le tri : les variantes les mieux adaptees a leur environnement survivent et se reproduisent davantage.\n\nSans mutation, pas d'evolution : c'est le seul mecanisme qui cree de nouvelles variantes genetiques sur lesquelles la selection peut agir."
+    image: {fileID: 0}
+  - title: "Historique"
+    subtitle: "De la variation accidentselle au moteur de l'evolution"
+    body: "Le terme mutation a ete introduit par Hugo de Vries en 1901 pour decrire les variations brutales observees chez l'onagre (Oenothera lamarckiana), une plante qui produit regulierement des formes nouvelles sans intermediates.\n\nDans les annees 1920-1930, le debat oppose mutationnistes (qui croient en des variations brutales) et gradualistes (qui croient en de petites variations cumulatives). La synthese moderne des annees 1930-1950 (Ronald Fisher, J.B.S. Haldane, Sewall Wright) unifie les deux : les mutations fournissent la matiere premiere, la selection naturelle oriente leur accumulation.\n\nEn 1953, la decouverte de la structure de l'ADN precise la nature chimique des mutations : substitution d'une base, insertion, deletion. Les annees 1960 decrivent le code genetique et les mutations de sens (missense, nonsense, frameshift).\n\nAujourd'hui, la genetique des populations quantifie les taux de mutation (environ 10^-9 par paire de bases par generation chez l'Homme), et la genomique compare les mutations entre especes pour reconstruire les arbres phylogenetiques."
+    image: {fileID: 0}
+  - title: "Types de mutations"
+    subtitle: "Une classification des changements"
+    body: "On distingue les mutations par leur taille et leur mecanisme.\n\nMutations ponctuelles (une seule base) :\n- Substitution : remplacement d'une base par une autre. Transition (purine -> purine ou pyrimidine -> pyrimidine) ou transversion (purine <-> pyrimidine).\n- Insertion : ajout d'une base, decale le cadre de lecture (frameshift).\n- Deletion : perte d'une base, meme effet frameshift.\n\nMutations de grande echelle :\n- Duplication : copie d'un segment, peut creer des genes nouveaux par divergence.\n- Deletion chromosomique : perte d'un segment entier, cause des syndromes (ex : syndrome de Williams-Beuren, deletion du chromosome 7).\n- Inversion : retournement d'un segment, peut disrupt des genes aux points de cassure.\n- Translocation : echange de segments entre chromosomes non homologues, cause de leucemies (ex : chromosome Philadelphie, translocation 9-22).\n\nMutations d'instabilite :\n- Expansion de repeats (maladie de Huntington : repetition CAG qui s'allonge).\n- Mutations induites par elements mobiles (transposons, retrovirus)."
+    image: {fileID: 0}
+  - title: "Causes"
+    subtitle: "Erreurs de copie, agressions externes, instabilite genome"
+    body: "Les mutations ont trois grandes origines.\n\nErreurs de replication : la DNA polymerase fait environ une erreur sur 10 milliards de bases, mais avec 3 milliards de paires par genome et des millions de divisions cellulaires, des erreurs subsistent. Les systemes de reparation (reparation des mismatches, reparation par excision de base) corrigent la plupart d'entre elles.\n\nAgents mutagenes exogenes : radiations ionisantes (UV, rayons X, gamma) cassent les liaisons phosphodiester et creent des dimeres de thymine ; agents chimiques (benzene, aflatoxine, tabac) modifient ou suppriment des bases ; certains virus integrent leur genome dans l'ADN hote.\n\nInstabilite genome endogene : les sequences repetees (microsatellites) sont prone aux glissements de polymerase ; les transposons sautent d'un endroit a l'autre du genome ; les retrovirus endogenes (8 % du genome humain) peuvent se reactiver.\n\nLe vieillissement est associe a une accumulation de mutations somatiques : les cellules accumulent des lesions, les systemes de reparation s'affaiblissent, et le risque de cancer augmente exponentiellement avec l'age."
+    image: {fileID: 0}
+  - title: "Effets"
+    subtitle: "Neutre, deletere, benefique : le tri de la selection"
+    body: "La plupart des mutations sont neutres : elles touchent des regions non codantes ou produisent des changements silencieux (le codon change mais l'acide amine reste le meme, grace a la degenerate du code genetique).\n\nLes mutations deleteres sont les plus visibles :\n- Mutations faux-sens (missense) : changent un acide amine, peuvent perturber la structure de la proteine (ex : drepanocytose, un acide glutamique remplace par une valine dans l'hemoglobine).\n- Mutations non-sens (nonsense) : creent un codon stop premature, la proteine est tronquee.\n- Mutations frameshift : decalent tout le cadre de lecture en aval, generalement catastrophiques.\n\nLes mutations benefiques sont rares mais cruciales pour l'evolution : la persistance de la lactase a l'age adulte (mutation du gene LCT) a permis la consommation de lait apres le sevrage ; la resistance au paludisme par la drepanocytose heterozygote est un equilibre evolutionnaire celebre ; la mutation CCR5-delta32 confere une resistance au VIH.\n\nLa selection naturelle ne voit pas les mutations en elles-memes mais leurs consequences sur la valeur selective : survie, reproduction, adaptation a l'environnement."
+    image: {fileID: 0}
+  - title: "Mutation et polymorphisme"
+    subtitle: "Quand la variation devient la norme"
+    body: "Une mutation devient un polymorphisme quand elle atteint une frequence significative dans une population (generalement > 1 %). Le polymorphisme est la variation hereditaire normale entre individus : couleur des yeux, groupe sanguin, intollerance au gluten, etc.\n\nLe polymorphisme nucleotidique (SNP, single nucleotide polymorphism) est la forme la plus courante : une seule base differe entre deux individus. On estime environ 4 a 5 millions de SNP par genome humain.\n\nCertains polymorphismes sont cliniquement significatifs : variants dans les genes CYP450 qui influencent le metabolisme des medicaments (pharmacogenomique), variants dans les genes de coagulation (facteur V Leiden), variants dans le gene APOE associes a la maladie d'Alzheimer.\n\nLa distinction mutation/polymorphisme est quantitative, pas qualitative : une mutation rare et pathogene peut devenir un polymorphisme si elle se repand (par exemple sous pression selective ou derive genetique). L'important est la frequence dans la population et l'effet phenotypique."
+    image: {fileID: 0}
+  - title: "Applications modernes"
+    subtitle: "Explorer, corriger, exploiter les mutations"
+    body: "Le sequencage de nouvelle generation permet de detecter des millions de mutations par genome : diagnostic de maladies rares, cancer (mutations somatiques tumorales), depistage de porteurs.\n\nLa medecine personnalisee utilise le profil mutationnel du patient pour choisir les traitements : certains anticancers ne sont efficaces que sur des tumeurs porteuses de mutations specifiques (HER2, EGFR, BRAF).\n\nCRISPR-Cas9 permet de corriger des mutations : des essais cliniques visent a reparer la mutation de la drepanocytose, de la beta-thalassemie ou du deficit immunitaire. La therapie genique utilise des vecteurs viraux pour remplacer un gene mute par une copie saine.\n\nEn recherche evolutive, la comparaison des mutations entre especes et populations permet de reconstruire les arbres phylogenetiques, d'estimer les dates de divergence et de comprendre l'adaptation. Les mutations sont aussi des biomarqueurs : certaines predisposent au cancer, aux maladies cardiovasculaires ou neurodegeneratives.\n\nEn agriculture, l'induction de mutations (mutagenese) a produit des varietes utiles : blé nain (revolution verte), riz dore, nombreuses plantes ornementales."
+    image: {fileID: 0}
+  - title: "Resume"
+    subtitle: "Le moteur de la diversite et parfois de la maladie"
+    body: "La mutation est la seule source de nouvelle variation genetique : sans elle, pas d'evolution, pas d'adaptation, pas de diversite. Elle est aleatoire, non orientee, et c'est la selection naturelle qui fait le tri entre les variantes.\n\nLa plupart des mutations sont neutres ou deleteres ; rares sont benefiques, mais ce sont elles qui ont permis des adaptations majeures (lactase, resistance aux maladies, vision des couleurs chez les primates).\n\nLa genetique moderne a precise les mecanismes (replication, mutagenes, instabilite), les types (ponctuelles, chromosomiques, expansions) et les consequences (maladies, polymorphismes, evolution). Les outils d'edition genetique (CRISPR) permettent desormais de corriger ou d'exploiter les mutations.\n\nProchaine fiche du Codex : CRISPR, les ciseaux moleculaires qui revolutionnent la biologie."
+    image: {fileID: 0}

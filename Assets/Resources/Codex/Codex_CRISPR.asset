@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c0d3a1b2e4f5061728394a5b6c7d8e01, type: 3}
+  m_Name: Codex_CRISPR
+  m_EditorClassIdentifier: Assembly-CSharp::BioDoku.Codex.CodexEntryData
+  id: crispr
+  title: "CRISPR"
+  shortDescription: "Les ciseaux a ADN"
+  fullDescription: "CRISPR-Cas9 est une technique de modification genetique reparee dans les bacteries."
+  unlockLevel: 100
+  image: {fileID: 0}
+  deepSections:
+  - title: "Introduction"
+    subtitle: "Le systeme immunitaire bacterien devenu outil universel"
+    body: "CRISPR-Cas9 est une technique de modification genetique qui permet de couper l'ADN a un endroit precis, comme des ciseaux moleculaires. Le nom CRISPR signifie Clustered Regularly Interspaced Short Palindromic Repeats — des sequences repetees observees dans le genome bacterien.\n\nLa decouverte est ironique : ce systeme, d'abord observe comme une curiosite bacterienne, est devenu l'outil le plus puissant de l'ingenierie genetique. Il permet de corriger une mutation, d'inactiver un gene, d'inserer une sequence ou de modifier une base, avec une precision inedite.\n\nEn 2020, le prix Nobel de chimie est attribue a Emmanuelle Charpentier et Jennifer Doudna pour le developpement de CRISPR-Cas9. Depuis, des milliers de laboratoires utilisent cette technologie pour la recherche, la medecine, l'agriculture et la biologie synthetique.\n\nLe principe est elegant : un ARN guide (guide RNA) reconnait la sequence cible dans l'ADN, et l'enzyme Cas9 coupe les deux brins a cet endroit. La cellule repare ensuite la coupure — parfois en introduisant la sequence souhaitee si on fournit un ADN template."
+    image: {fileID: 0}
+  - title: "Historique"
+    subtitle: "D'une observation bacterienne au Nobel"
+    body: "En 1987, Yoshizumi Ishino observe pour la premiere fois des sequences repetees et espacees dans le genome de la bacterie Escherichia coli — sans comprendre leur role. Dans les annees 1990, des equipes europeennes (notamment celles de Francisco Mojica en Espagne) decouvrent que ces sequences sont associees a des fragments d'ADN viral : c'est un systeme immunitaire bacterien qui memorise les infections passees.\n\nEn 2007, il est demontre que les bacteries utilisent ces sequences pour reconnaitre et detruire l'ADN viral. Le systeme est nomme CRISPR-Cas.\n\nEn 2012, Emmanuelle Charpentier (alors a l'Universite d'Umea) et Jennifer Doudna (UC Berkeley) publient la demonstration que Cas9 peut etre programme pour couper n'importe quelle sequence d'ADN ciblee par un ARN guide synthetique. C'est le moment ou un systeme bacterien devient un outil universel de biologie.\n\nLa technologie explose : en 2013, les premiers essais dans des cellules humaines ; en 2015, les premiers essais cliniques ; en 2020, le Nobel. Des variantes plus precises (base editing, prime editing) emergent dans les annees suivantes."
+    image: {fileID: 0}
+  - title: "Mecanisme"
+    subtitle: "Comment Cas9 trouve et coupe l'ADN"
+    body: "Le systeme CRISPR-Cas9 fonctionne en deux etapes.\n\nReconnaissance : un ARN guide (sgRNA, single guide RNA) est synthetise pour correspondre a la sequence cible de l'ADN. Ce guide est combine a l'enzyme Cas9 pour former un complexe de reconnaissance. La sequence cible doit etre adjacente a une courte sequence appelee PAM (Protospacer Adjacent Motif, generalement NGG pour Cas9).\n\nCoupe : Cas9 est une endonuclease qui recognise la structure en double helice. Quand l'ARN guide s'apparie parfaitement avec le brin cible (par complementarite des bases A-T, C-G), Cas9 effectue une coupure double brin 3 paires de bases en amont du PAM.\n\nReparation : la cellule repare la coupure par deux voies. La NHEJ (Non-Homologous End Joining) recolle les extremites sans template — souvent en introduisant de petites insertions/deletions (indels) qui inactivent le gene. La HDR (Homology-Directed Repair) utilise un ADN template fourni pour reintroduire une sequence precise — c'est ainsi qu'on corrige une mutation ou insere un gene.\n\nLa precision depend de la qualite de l'ARN guide : un guide parfaitement complementaire coupe efficacement, mais peut aussi reconnaitre des sequences similaires (effets hors-cible, off-target)."
+    image: {fileID: 0}
+  - title: "Les variantes"
+    subtitle: "Au-dela de Cas9 : une famille d'outils"
+    body: "Cas9 n'est que le premier membre d'une famille grandissante.\n\nCas12 (Cpf1) : une autre endonuclease CRISPR, plus petite, qui cree des coupures decalees et peut traiter des ARN (utile pour le diagnostic).\n\nBase editing : fusionne Cas9 inactive (nickase) a une deaminase qui convertit une base en une autre sans couper l'ADN — par exemple C->T ou A->G. Permet de corriger des mutations ponctuelles sans risque de cassure double brin.\n\nPrime editing : une reverse transcriptase fuzionee a Cas9 nickase utilise un pegRNA pour ecrire une nouvelle sequence directement — peut corriger presque n'importe quelle mutation, insertions et deletions comprises.\n\nEpigenome editing : des versions de Cas9 inactive fusionnees a des effecteurs epigenetiques (methyltransferases, histone acetyltransferases) activent ou desactivent l'expression d'un gene sans modifier la sequence d'ADN — reversible et potentiellement plus sur.\n\nRNA editing : des systemes CRISPR-Cas13 ciblent l'ARN pour le modifier ou le degrader — utile quand on veut un effet temporaire ou eviter de toucher l'ADN."
+    image: {fileID: 0}
+  - title: "Applications"
+    subtitle: "Recherche, medecine, agriculture, diagnostic"
+    body: "En recherche, CRISPR a democratise l'edition genetique : des milliers de laboratoires créent des modeles animaux (souris, zebrafish, drosophile) avec des mutations specifiques pour etudier les maladies. Des screens CRISPR a grande echelle identifient les genes essentiels au cancer ou a une infection.\n\nEn medecine, les applications sont revolutionnaires : correction de mutations (drepanocytose, beta-thalassemie, deficit immunitaire SCID), inactivation de genes viraux (VIH, herpès), destruction de cellules tumorales (CAR-T edites par CRISPR), production de greffes universelles (retrait des antigenes HLA). Des essais cliniques sont en cours pour la sickle cell disease, l'amaurose congenitale de Leber, et plusieurs cancers.\n\nEn agriculture, CRISPR cree des varietes ameliorees sans transgenese : ble resistant a la rouille, tomates a longue conservation, porcs resistants a la peste africaine (PRRS), cultures sans gluten.\n\nEn diagnostic, des systemes CRISPR (SHERLOCK, DETECTR) detectent des sequences virales ou bacteriennes avec une sensibilite extreme — des tests rapides pour Covid-19, Zika, dengue, sans equipement complexe."
+    image: {fileID: 0}
+  - title: "Limites et ethique"
+    subtitle: "Puissance, precautions et debates"
+    body: "Malgre sa precision, CRISPR n'est pas parfait. Les effets hors-cible (off-target) peuvent couper des sequences similaires et creer des mutations non desirables. Des methodes ameliorent la specificite (High-Fidelity Cas9, eSpCas9) mais le risque n'est pas zero, surtout pour l'edition heritable.\n\nL'edition germinale (spermatozoides, ovules, embryons) souleve des questions ethique majeures : les modifications seraient heritees par les generations futures. En 2018, He Jiankui annonce avoir edite des embryons humains pour inactiver le gene CCR5 (resistance au VIH) — une premiere mondiale condamnee par la communaute scientifique. L'OMS a depuis publie un cadre de gouvernance pour l'edition germinale.\n\nL'equite d'acces est un autre debat : les therapies CRISPR sont chères (des millions de dollars par patient pour les premiers essais), ce qui pourrait creuser les inegalites de sante. Des initiatives (Editas Medicine, CRISPR Therapeutics) travaillent a reduire les couts.\n\nEn agriculture, la regulation varie : l'UE considere les OGM CRISPR comme des OGM (directive 2001/18), tandis que les USA les exemptent de la regulation transgenique. Ce debat reflete des visions differentes du risque et de l'innovation."
+    image: {fileID: 0}
+  - title: "Resume"
+    subtitle: "Les ciseaux moleculaires qui ont change la biologie"
+    body: "CRISPR-Cas9 est ne d'un systeme immunitaire bacterien et est devenu l'outil le plus puissant de l'ingenierie genetique. Sa precision, sa simplicite et son cout reduit en ont fait un standard de laboratoire en moins de dix ans.\n\nLe mecanisme — ARN guide + endonuclease Cas9 + reparation cellulaire — permet de couper, corriger, inactiver ou insérer de l'information genetique avec une precision inedite. Les variantes (base editing, prime editing, epigenome editing) elargissent encore les possibilites.\n\nLes applications sont deja revolutionnaires : modeles de maladies, therapies geniques, agriculture, diagnostic rapide. Les defis restent : effets hors-cible, ethique de l'edition heritable, equite d'acces, regulation.\n\nProchaine fiche du Codex : les OGM, les organismes dont le genome a ete modifie par ces techniques."
+    image: {fileID: 0}
